@@ -10,7 +10,7 @@ window.onload = function() {
       turningRight = false,
       turningLeft = false,
       thrusting = false;
-
+  
   update();
 
   document.addEventListener("keydown", function(event) {
@@ -55,6 +55,10 @@ window.onload = function() {
   function update() {
     context.clearRect(0, 0, width, height);
 
+    context.font = "20px 'Press Start 2P'";
+    context.fillStyle = "royalblue";
+    context.textAlign = "center";
+    context.fillText("SAIL YOUR SHIP!", width / 2, 40);
 
     if (turningLeft) {
       angle -= 0.05;
