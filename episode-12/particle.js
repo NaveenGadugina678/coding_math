@@ -2,6 +2,7 @@ var particle = {
   position: null,
   velocity: null,
   radius: null,
+  friction: null,
 
   create: function(x, y, rad, speed, direction) {
     var obj = Object.create(this);
@@ -14,6 +15,9 @@ var particle = {
   },
 
   update: function() {
+    this.friction.setX(-.01 * this.velocity.getX());
+    this.friction.setY(-.01 * this.velocity.getY());
+    this.velocity.addTo(this.friction);
     this.position.addTo(this.velocity);
   },
 

@@ -26,7 +26,7 @@ window.onload = function() {
       context.lineTo(C.x, C.y);
       context.moveTo(B.x, B.y);
       context.lineTo(D.x, D.y);
-      context.strokeStyle = "rgba(183, 239, 23, 1)";
+      context.strokeStyle = "blue";
       context.stroke();
     }
 
